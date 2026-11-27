@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">SaimoPlay</string>
+    <string name="nav_home">Início</string>
+    <string name="nav_live">Ao vivo</string>
+    <string name="nav_movies">Filmes</string>
+    <string name="nav_series">Séries</string>
+    <string name="nav_favorites">Favoritos</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="welcome_cta">ADICIONAR MINHA LISTA</string>
+    <string name="welcome_title">Seu player IPTV pessoal, privado e sem anúncios</string>
+    <string name="welcome_subtitle">Importe suas próprias listas M3U, arquivos locais ou conecte-se ao seu provedor Xtream Codes com total controle local.</string>
+    <string name="action_watch">ASSISTIR</string>
+    <string name="action_back">Voltar</string>
+    <string name="kids_mode_badge">Modo Infantil</string>
+    <string name="epg_no_guide">Sem programação EPG vinculada</string>
+    <string name="downloads_disclaimer">Apenas conteúdos cuja origem autorize expressamente o armazenamento offline podem ser baixados.</string>
+</resources>

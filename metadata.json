@@ -1,0 +1,6 @@
+{
+  "name": "SaimoPlay",
+  "description": "Player multimídia IPTV moderno em Jetpack Compose para listas M3U, provedores Xtream Codes, guia EPG XMLTV, perfis e reprodução avançada com Media3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
